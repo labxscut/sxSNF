@@ -38,3 +38,11 @@ sxsnf_multimodal_run*/
 Thumbs.db
 .vscode/
 .idea/
+
+# agent scratch + temp logs (see sop/hc.any-agent.repo-scripts-tmp)
+tmp/
+logs/
+[0-9A-Za-z]tmp/
+[0-9A-Za-z]logs/
+[0-9A-Za-z][0-9A-Za-z]tmp/
+[0-9A-Za-z][0-9A-Za-z]logs/
